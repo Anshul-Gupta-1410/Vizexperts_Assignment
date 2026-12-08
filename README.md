@@ -82,6 +82,14 @@ Controlled synthetic checks were run on a supplied altered image using the known
 
 These are controlled synthetic tests, not additional real-world validation datasets.
 
+## Alternative Approaches Evaluated
+
+Additional component-local experiments were run on the four unresolved TestCase2 stencil regions. Adaptive morphological reconstruction, assembly-graph neighbourhood analysis, multi-scale template matching, HOG, LBP, SSIM, and ORB were evaluated alongside the production geometric evidence. The fragmented stencil regions could not be reconstructed into isolated component silhouettes, and high local scores frequently belonged to adjacent plates, holes, or hardware rather than the intended stencil.
+
+CPU experiments also evaluated DINOv2-small dense/local feature similarity and MobileSAM point-prompted segmentation using full-resolution local crops. DINOv2 produced comparable CAD-to-photo similarity for known present hardware and known absent holes, so its scores were not reliable presence evidence. For the four unresolved components, MobileSAM achieved only 0.06% to 0.63% target-stencil purity; its predicted regions were almost entirely associated with neighbouring stencil regions. These approaches were not integrated because they did not improve reliable component-level classification and would add dependencies or false-positive risk. The evaluated methods could not reliably classify these components from the supplied images and masks; this does not establish that they are theoretically unclassifiable.
+
+The production implementation remains lightweight, CPU-compatible, and depends only on OpenCV and NumPy.
+
 ## Assumptions and Limitations
 
 - Inspection is single-view: hidden or fully occluded components cannot be established from the supplied view.
