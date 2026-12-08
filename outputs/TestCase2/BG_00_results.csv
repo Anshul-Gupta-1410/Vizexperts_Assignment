@@ -1,0 +1,33 @@
+part_name,stencil_value,status,similarity_score,pixels,reason
+Side cover 2,1,Not Verifiable,,0,Stencil value is not represented in the CAD mask
+Side cover-1,2,Present,0.254,543870,real-assembly coverage 0.99 with local boundary support 0.29
+Large_washer-2,3,Not Verifiable,,0,Stencil value is not represented in the CAD mask
+Large_washer-3,4,Present,0.399,40,strong CAD/photo boundary match 0.57
+Large_washer-4,5,Present,0.439,37,strong CAD/photo boundary match 0.63
+Large_washer-5,6,Not Verifiable,,0,Stencil value is not represented in the CAD mask
+Large_washer-1,7,Present,0.365,58,strong CAD/photo boundary match 0.52
+Small_Washer_2,8,Not Verifiable,0.192,1513,CAD mask is fragmented into 263 disconnected visible pieces; no isolated component silhouette
+Small_Washer_1,9,Present,0.177,1000,real-assembly coverage 0.93 with local boundary support 0.25
+Nuts_M10_5,10,Not Verifiable,,0,Stencil value is not represented in the CAD mask
+Nuts_M10_4,11,Present,0.479,24,strong CAD/photo boundary match 0.68
+Nuts_M10_3,12,Not Verifiable,,0,Stencil value is not represented in the CAD mask
+Nuts_M10_2,13,Not Verifiable,,0,Stencil value is not represented in the CAD mask
+Nuts_M10_1,14,Present,0.323,60,strong CAD/photo boundary match 0.46
+Bolts_M10_5,15,Present,0.311,4292,strong CAD/photo boundary match 0.44
+Bolts_M10_4,16,Not Verifiable,0.137,1746,CAD mask is fragmented into 366 disconnected visible pieces; no isolated component silhouette
+Bolts_M10_3,17,Present,0.741,787,strong CAD/photo boundary match 1.00
+Bolts_M10_2,18,Not Verifiable,,0,Stencil value is not represented in the CAD mask
+Bolts_M10_1,19,Present,0.317,4752,strong CAD/photo boundary match 0.45
+Nuts_M8_6,20,Not Verifiable,,0,Stencil value is not represented in the CAD mask
+Nuts_M8_5,21,Present,0.373,66,strong CAD/photo boundary match 0.52
+Nuts_M8_4,22,Present,0.396,122,strong CAD/photo boundary match 0.57
+Nuts_M8_3,23,Not Verifiable,0.118,129,CAD mask is fragmented into 56 disconnected visible pieces; no isolated component silhouette
+Nuts_M8_2,24,Not Verifiable,0.145,2267,CAD mask is fragmented into 366 disconnected visible pieces; no isolated component silhouette
+Nuts_M8_1,25,Present,0.475,30,strong CAD/photo boundary match 0.68
+Bolts_M8_6,26,Not Verifiable,,0,Stencil value is not represented in the CAD mask
+Bolts_M8_5,27,Not Verifiable,,0,Stencil value is not represented in the CAD mask
+Bolts_M8_4,28,Present,0.315,11937,strong CAD/photo boundary match 0.45
+Bolts_M8_3,29,Present,0.386,11617,strong CAD/photo boundary match 0.55
+Bolts_M8_2,30,Absent,0.119,12172,peer-relative texture is missing (0.32)
+Bolts_M8_1,31,Absent,0.045,12333,peer-relative texture is missing (0.35)
+Box,32,Present,0.202,1683406,real-assembly coverage 0.97 with local boundary support 0.25

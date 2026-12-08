@@ -1,0 +1,268 @@
+{
+  "case": "TestCase2",
+  "image": "BG_00.png",
+  "summary": {
+    "total": 32,
+    "present": 16,
+    "absent": 2,
+    "not_verifiable": 14
+  },
+  "parts": [
+    {
+      "part_name": "Side cover 2",
+      "stencil_value": 1,
+      "status": "Not Verifiable",
+      "similarity_score": null,
+      "pixels": 0,
+      "reason": "Stencil value is not represented in the CAD mask"
+    },
+    {
+      "part_name": "Side cover-1",
+      "stencil_value": 2,
+      "status": "Present",
+      "similarity_score": 0.254,
+      "pixels": 543870,
+      "reason": "real-assembly coverage 0.99 with local boundary support 0.29"
+    },
+    {
+      "part_name": "Large_washer-2",
+      "stencil_value": 3,
+      "status": "Not Verifiable",
+      "similarity_score": null,
+      "pixels": 0,
+      "reason": "Stencil value is not represented in the CAD mask"
+    },
+    {
+      "part_name": "Large_washer-3",
+      "stencil_value": 4,
+      "status": "Present",
+      "similarity_score": 0.399,
+      "pixels": 40,
+      "reason": "strong CAD/photo boundary match 0.57"
+    },
+    {
+      "part_name": "Large_washer-4",
+      "stencil_value": 5,
+      "status": "Present",
+      "similarity_score": 0.439,
+      "pixels": 37,
+      "reason": "strong CAD/photo boundary match 0.63"
+    },
+    {
+      "part_name": "Large_washer-5",
+      "stencil_value": 6,
+      "status": "Not Verifiable",
+      "similarity_score": null,
+      "pixels": 0,
+      "reason": "Stencil value is not represented in the CAD mask"
+    },
+    {
+      "part_name": "Large_washer-1",
+      "stencil_value": 7,
+      "status": "Present",
+      "similarity_score": 0.365,
+      "pixels": 58,
+      "reason": "strong CAD/photo boundary match 0.52"
+    },
+    {
+      "part_name": "Small_Washer_2",
+      "stencil_value": 8,
+      "status": "Not Verifiable",
+      "similarity_score": 0.192,
+      "pixels": 1513,
+      "reason": "CAD mask is fragmented into 263 disconnected visible pieces; no isolated component silhouette"
+    },
+    {
+      "part_name": "Small_Washer_1",
+      "stencil_value": 9,
+      "status": "Present",
+      "similarity_score": 0.177,
+      "pixels": 1000,
+      "reason": "real-assembly coverage 0.93 with local boundary support 0.25"
+    },
+    {
+      "part_name": "Nuts_M10_5",
+      "stencil_value": 10,
+      "status": "Not Verifiable",
+      "similarity_score": null,
+      "pixels": 0,
+      "reason": "Stencil value is not represented in the CAD mask"
+    },
+    {
+      "part_name": "Nuts_M10_4",
+      "stencil_value": 11,
+      "status": "Present",
+      "similarity_score": 0.479,
+      "pixels": 24,
+      "reason": "strong CAD/photo boundary match 0.68"
+    },
+    {
+      "part_name": "Nuts_M10_3",
+      "stencil_value": 12,
+      "status": "Not Verifiable",
+      "similarity_score": null,
+      "pixels": 0,
+      "reason": "Stencil value is not represented in the CAD mask"
+    },
+    {
+      "part_name": "Nuts_M10_2",
+      "stencil_value": 13,
+      "status": "Not Verifiable",
+      "similarity_score": null,
+      "pixels": 0,
+      "reason": "Stencil value is not represented in the CAD mask"
+    },
+    {
+      "part_name": "Nuts_M10_1",
+      "stencil_value": 14,
+      "status": "Present",
+      "similarity_score": 0.323,
+      "pixels": 60,
+      "reason": "strong CAD/photo boundary match 0.46"
+    },
+    {
+      "part_name": "Bolts_M10_5",
+      "stencil_value": 15,
+      "status": "Present",
+      "similarity_score": 0.311,
+      "pixels": 4292,
+      "reason": "strong CAD/photo boundary match 0.44"
+    },
+    {
+      "part_name": "Bolts_M10_4",
+      "stencil_value": 16,
+      "status": "Not Verifiable",
+      "similarity_score": 0.137,
+      "pixels": 1746,
+      "reason": "CAD mask is fragmented into 366 disconnected visible pieces; no isolated component silhouette"
+    },
+    {
+      "part_name": "Bolts_M10_3",
+      "stencil_value": 17,
+      "status": "Present",
+      "similarity_score": 0.741,
+      "pixels": 787,
+      "reason": "strong CAD/photo boundary match 1.00"
+    },
+    {
+      "part_name": "Bolts_M10_2",
+      "stencil_value": 18,
+      "status": "Not Verifiable",
+      "similarity_score": null,
+      "pixels": 0,
+      "reason": "Stencil value is not represented in the CAD mask"
+    },
+    {
+      "part_name": "Bolts_M10_1",
+      "stencil_value": 19,
+      "status": "Present",
+      "similarity_score": 0.317,
+      "pixels": 4752,
+      "reason": "strong CAD/photo boundary match 0.45"
+    },
+    {
+      "part_name": "Nuts_M8_6",
+      "stencil_value": 20,
+      "status": "Not Verifiable",
+      "similarity_score": null,
+      "pixels": 0,
+      "reason": "Stencil value is not represented in the CAD mask"
+    },
+    {
+      "part_name": "Nuts_M8_5",
+      "stencil_value": 21,
+      "status": "Present",
+      "similarity_score": 0.373,
+      "pixels": 66,
+      "reason": "strong CAD/photo boundary match 0.52"
+    },
+    {
+      "part_name": "Nuts_M8_4",
+      "stencil_value": 22,
+      "status": "Present",
+      "similarity_score": 0.396,
+      "pixels": 122,
+      "reason": "strong CAD/photo boundary match 0.57"
+    },
+    {
+      "part_name": "Nuts_M8_3",
+      "stencil_value": 23,
+      "status": "Not Verifiable",
+      "similarity_score": 0.118,
+      "pixels": 129,
+      "reason": "CAD mask is fragmented into 56 disconnected visible pieces; no isolated component silhouette"
+    },
+    {
+      "part_name": "Nuts_M8_2",
+      "stencil_value": 24,
+      "status": "Not Verifiable",
+      "similarity_score": 0.145,
+      "pixels": 2267,
+      "reason": "CAD mask is fragmented into 366 disconnected visible pieces; no isolated component silhouette"
+    },
+    {
+      "part_name": "Nuts_M8_1",
+      "stencil_value": 25,
+      "status": "Present",
+      "similarity_score": 0.475,
+      "pixels": 30,
+      "reason": "strong CAD/photo boundary match 0.68"
+    },
+    {
+      "part_name": "Bolts_M8_6",
+      "stencil_value": 26,
+      "status": "Not Verifiable",
+      "similarity_score": null,
+      "pixels": 0,
+      "reason": "Stencil value is not represented in the CAD mask"
+    },
+    {
+      "part_name": "Bolts_M8_5",
+      "stencil_value": 27,
+      "status": "Not Verifiable",
+      "similarity_score": null,
+      "pixels": 0,
+      "reason": "Stencil value is not represented in the CAD mask"
+    },
+    {
+      "part_name": "Bolts_M8_4",
+      "stencil_value": 28,
+      "status": "Present",
+      "similarity_score": 0.315,
+      "pixels": 11937,
+      "reason": "strong CAD/photo boundary match 0.45"
+    },
+    {
+      "part_name": "Bolts_M8_3",
+      "stencil_value": 29,
+      "status": "Present",
+      "similarity_score": 0.386,
+      "pixels": 11617,
+      "reason": "strong CAD/photo boundary match 0.55"
+    },
+    {
+      "part_name": "Bolts_M8_2",
+      "stencil_value": 30,
+      "status": "Absent",
+      "similarity_score": 0.119,
+      "pixels": 12172,
+      "reason": "peer-relative texture is missing (0.32)"
+    },
+    {
+      "part_name": "Bolts_M8_1",
+      "stencil_value": 31,
+      "status": "Absent",
+      "similarity_score": 0.045,
+      "pixels": 12333,
+      "reason": "peer-relative texture is missing (0.35)"
+    },
+    {
+      "part_name": "Box",
+      "stencil_value": 32,
+      "status": "Present",
+      "similarity_score": 0.202,
+      "pixels": 1683406,
+      "reason": "real-assembly coverage 0.97 with local boundary support 0.25"
+    }
+  ]
+}

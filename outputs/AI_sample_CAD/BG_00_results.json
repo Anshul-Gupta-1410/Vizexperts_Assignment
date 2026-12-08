@@ -1,0 +1,268 @@
+{
+  "case": "AI_sample_CAD",
+  "image": "BG_00.png",
+  "summary": {
+    "total": 32,
+    "present": 29,
+    "absent": 0,
+    "not_verifiable": 3
+  },
+  "parts": [
+    {
+      "part_name": "side_cover",
+      "stencil_value": 1,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 4333,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "box",
+      "stencil_value": 2,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 2672169,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "slanted_plate",
+      "stencil_value": 3,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 358,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "small_washer_2",
+      "stencil_value": 4,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 700,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "small_washer_1",
+      "stencil_value": 5,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 531,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "large_washer_5",
+      "stencil_value": 6,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 14443,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "large_washer_4",
+      "stencil_value": 7,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 25535,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "large_washer_3",
+      "stencil_value": 8,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 12775,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "large_washer_2",
+      "stencil_value": 9,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 17200,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "large_washer_1",
+      "stencil_value": 10,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 23418,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "M10_nuts_5",
+      "stencil_value": 11,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 291,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "M10_nuts_4",
+      "stencil_value": 12,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 211,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "M10_nuts_3",
+      "stencil_value": 13,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 199,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "M10_nuts_2",
+      "stencil_value": 14,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 72,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "M10_nuts_1",
+      "stencil_value": 15,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 105,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "M8_nuts_3",
+      "stencil_value": 16,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 6916,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "M8_nuts_6",
+      "stencil_value": 17,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 267,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "M8_nuts_5",
+      "stencil_value": 18,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 114,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "M8_nuts_4",
+      "stencil_value": 19,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 84,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "M8_nuts_1",
+      "stencil_value": 20,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 394,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "M8_nuts_2",
+      "stencil_value": 21,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 109,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "stencil_value": 22,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 20258,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "stencil_value": 23,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 24811,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "stencil_value": 24,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 30763,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "stencil_value": 25,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 31493,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "stencil_value": 26,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 20102,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "stencil_value": 27,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 3107,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "stencil_value": 28,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 18,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "stencil_value": 29,
+      "status": "Not Verifiable",
+      "similarity_score": null,
+      "pixels": 0,
+      "reason": "Stencil value is not represented in the CAD mask"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "stencil_value": 30,
+      "status": "Not Verifiable",
+      "similarity_score": null,
+      "pixels": 0,
+      "reason": "Stencil value is not represented in the CAD mask"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "stencil_value": 31,
+      "status": "Not Verifiable",
+      "similarity_score": null,
+      "pixels": 0,
+      "reason": "Stencil value is not represented in the CAD mask"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "stencil_value": 32,
+      "status": "Present",
+      "similarity_score": 1.0,
+      "pixels": 5565,
+      "reason": "reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00"
+    }
+  ]
+}

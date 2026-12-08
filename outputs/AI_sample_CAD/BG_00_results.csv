@@ -1,0 +1,33 @@
+part_name,stencil_value,status,similarity_score,pixels,reason
+side_cover,1,Present,1.0,4333,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+box,2,Present,1.0,2672169,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+slanted_plate,3,Present,1.0,358,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+small_washer_2,4,Present,1.0,700,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+small_washer_1,5,Present,1.0,531,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+large_washer_5,6,Present,1.0,14443,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+large_washer_4,7,Present,1.0,25535,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+large_washer_3,8,Present,1.0,12775,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+large_washer_2,9,Present,1.0,17200,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+large_washer_1,10,Present,1.0,23418,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+M10_nuts_5,11,Present,1.0,291,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+M10_nuts_4,12,Present,1.0,211,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+M10_nuts_3,13,Present,1.0,199,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+M10_nuts_2,14,Present,1.0,72,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+M10_nuts_1,15,Present,1.0,105,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+M8_nuts_3,16,Present,1.0,6916,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+M8_nuts_6,17,Present,1.0,267,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+M8_nuts_5,18,Present,1.0,114,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+M8_nuts_4,19,Present,1.0,84,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+M8_nuts_1,20,Present,1.0,394,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+M8_nuts_2,21,Present,1.0,109,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+hex nut style 1 gradeab_iso-7_BRep_1.019,22,Present,1.0,20258,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+hex nut style 1 gradeab_iso-7_BRep_1.020,23,Present,1.0,24811,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+hex nut style 1 gradeab_iso-7_BRep_1.021,24,Present,1.0,30763,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+hex nut style 1 gradeab_iso-7_BRep_1.017,25,Present,1.0,31493,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+hex nut style 1 gradeab_iso-7_BRep_1.018,26,Present,1.0,20102,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+hex nut style 1 gradeab_iso-7_BRep_1.003,27,Present,1.0,3107,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+hex nut style 1 gradeab_iso-7_BRep_1.004,28,Present,1.0,18,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
+hex nut style 1 gradeab_iso-7_BRep_1.001,29,Not Verifiable,,0,Stencil value is not represented in the CAD mask
+hex nut style 1 gradeab_iso-7_BRep_1.002,30,Not Verifiable,,0,Stencil value is not represented in the CAD mask
+hex nut style 1 gradeab_iso-7_BRep_1.027,31,Not Verifiable,,0,Stencil value is not represented in the CAD mask
+hex nut style 1 gradeab_iso-7_BRep_1.028,32,Present,1.0,5565,reference appearance change 0.0; neighbourhood baseline 0.0; changed area 0.00
